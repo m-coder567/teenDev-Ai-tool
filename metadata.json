@@ -1,0 +1,6 @@
+{
+  "name": "TeenDev AI Earnings & Freelance Blueprint",
+  "description": "Apple-style web experience with live AI Chatbot mentor support, profit calculator, model matrix, and Gemini pitch generator for 17-year-old freelance web developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
