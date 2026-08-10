@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { Currency } from "./types";
 import { Navbar } from "./components/Navbar";
 import { OverviewHero } from "./components/OverviewHero";
@@ -93,6 +94,9 @@ export default function App() {
           </p>
         </div>
       </footer>
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
